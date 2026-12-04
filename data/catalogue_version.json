@@ -1,12 +1,12 @@
 {
  "catalogue.db": {
-  "sha256": "55f690e09a2a27fe5f18a3e318a4974bb21d35dc93e00225c203ab573a561b0d",
-  "bytes": 101154816
+  "sha256": "a71ec9cbf2944a3c3308ac64c65c16a5c96a08a194031436f211a7614cd4b607",
+  "bytes": 102301696
  },
  "clap.npz": {
-  "sha256": "816aafd1a8487dcc0adaad782104238ad223e211dccb807d1afd33ef11e2e8fb",
-  "bytes": 69036866
+  "sha256": "74e13ecbf46d946166f4f3dde7139c5b65feb5fb963ae3b4c54b37164b452859",
+  "bytes": 69733850
  },
- "updated": "2026-12-03T06:39:38Z",
- "tracks": 33404
+ "updated": "2026-12-04T07:22:23Z",
+ "tracks": 33802
 }
